@@ -41,3 +41,23 @@ go get github.com/golang/lint/golint
 # Install godep
 go get github.com/tools/godep
 ```
+
+# Checkout and build project
+
+This is assuming you are working directly against the main repository.  Please adjust for your own fork.
+
+```
+# Create directory for project
+cd $GOPATH
+mkdir -p src/github.com/joshgarnett
+
+# Checkout project
+git clone https://github.com/joshgarnett/sysminerd.git
+
+# Install dependencies
+cd sysminerd
+godep restore
+
+# Build
+go build
+```
