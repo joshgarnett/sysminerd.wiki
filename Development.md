@@ -79,7 +79,7 @@ After installing the packages, you shouldn't need to restart SublimeText, but yo
 
 ## Vagrant Testing
 
-A Vagrantfile is including in the repository, which sets up a VM for testing sysminerd on Ubuntu 14.04.  For those who haven't used Vagrant before, it is a great tool for automating the setup of development environments.  The latest download can be found at https://www.vagrantup.com/downloads.html Vagrant also depends on VirtualBox, which can be found at https://www.virtualbox.org/wiki/Downloads
+A Vagrantfile is included in the repository, which is used for setting up a VM for testing sysminerd on Ubuntu 14.04.  For those who haven't used Vagrant before, it is a great tool for automating the setup of development environments.  The latest download can be found at https://www.vagrantup.com/downloads.html Vagrant also depends on VirtualBox, which can be found at https://www.virtualbox.org/wiki/Downloads
 
 Starting up a VM for testing is as easy as running vagrant up in the project folder.  Full example:
 
