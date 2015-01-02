@@ -68,12 +68,12 @@ SublimeText makes for an easy to use IDE.  The latest version can be downloaded 
 
 Go to SublimeText -> Preferences -> Package Control and select Package Control: Install Package from the menu.  The following packages are recommended.
 
-* GoSublime - enables basic code completion and will automatically run go fmt on save
+* GoSublime
   * See https://github.com/DisposaBoy/GoSublime for a full list of features
-* SublimeLinter - general purpose package for managing linters
+* SublimeLinter
   * Tools -> SublimeLinter -> Lint Mode -> Load/save is recommended
-* SublimeLinter-contrib-golint - automatically run golint on save
-* SublimeLinter-contrib-govet - automatically run go vet on save
+* SublimeLinter-contrib-golint
+* SublimeLinter-contrib-govet
 
 After installing the packages, you shouldn't need to restart SublimeText, but you may see some oddities until you do.
 
