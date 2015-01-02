@@ -64,5 +64,13 @@ go build
 
 ## IDE Setup
 
-SublimeText makes for easy to use IDE.  The latest version can be downloaded at http://www.sublimetext.com/3 Afterwards follow the steps at https://packagecontrol.io/installation to install Package Control, an addon, which makes it easy to install additional packages for SublimeText.
+SublimeText makes for an easy to use IDE.  The latest version can be downloaded at http://www.sublimetext.com/3 Afterwards follow the steps at https://packagecontrol.io/installation to install Package Control, an addon, which makes it easy to install additional packages for SublimeText.
 
+Go to SublimeText -> Preferences -> Package Control and select Package Control: Install Package from the menu.  The following packages are recommended.
+
+* GoSublime - enables basic code completion and will automatically run go fmt on save
+  * See https://github.com/DisposaBoy/GoSublime for a full list of features
+* SublimeLinter - general purpose package for managing linters
+  * Tools -> SublimeLinter -> Lint Mode -> Load/save is recommended
+* SublimeLinter-contrib-golint - automatically run golint on save
+* SublimeLinter-contrib-govet - automatically run go vet on save
