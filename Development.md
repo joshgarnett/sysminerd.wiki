@@ -97,4 +97,4 @@ go build
 
 Note: Builds created from OSX will not run on Ubuntu.  You'll need to build it in the VM for testing.  
 
-The VM should setup all of the dependencies needed and has graphite running for viewing collected metrics.  The VM graphite install can be accessed by opening http://192.168.33.50/ in your browser.
+The VM should setup all of the dependencies needed and has graphite running for viewing collected metrics.  The graphite install can be accessed by opening up http://192.168.33.50/ in your browser.
