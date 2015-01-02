@@ -2,7 +2,7 @@
 
 This document will outline how to setup a local development environment on OSX.  
 
-# Software Dependencies
+## Software Dependencies
 
 Homebrew is an easy way to install go on OSX.  Instructions on how to install Homebrew can be found at http://brew.sh/
 
@@ -26,7 +26,7 @@ You also need to install mercurial so you can use go get.
 brew install hg
 ```
 
-# Install Go Dependencies
+## Install Go Dependencies
 
 Be sure to open a new shell after setting up your ~/.profile
 
@@ -42,7 +42,7 @@ go get github.com/golang/lint/golint
 go get github.com/tools/godep
 ```
 
-# Checkout and build project
+## Checkout and build project
 
 This is assuming you are working directly against the main repository.  Please adjust for your own fork.
 
@@ -61,3 +61,8 @@ godep restore
 # Build
 go build
 ```
+
+## IDE Setup
+
+SublimeText makes for easy to use IDE.  The latest version can be downloaded at http://www.sublimetext.com/3 Afterwards follow the steps at https://packagecontrol.io/installation to install Package Control, an addon, which makes it easy to install additional packages for SublimeText.
+
