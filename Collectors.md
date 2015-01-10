@@ -14,6 +14,7 @@ Below is the list of collectors targeted for the 0.1 release.
 | graphite | output | https://github.com/graphite-project/carbon output plugin | X | X |
 | influxdb | output | http://influxdb.com/ support | | |
 | redis | input | http://redis.io/ stats | | |
+| memcached | input | http://memcached.org/ stats | | |
 | mysql | input | http://www.mysql.com/ stats | | |
 | elasticsearch | input | http://www.elasticsearch.org/ cluster stats | | |
 | nginx | input | http://nginx.org/ stats | | |
@@ -24,3 +25,11 @@ Below is the list of collectors targeted for the 0.1 release.
 | Name | Type | Description | Linux | Windows |
 | ---- | ---- | ----------- | :---: | :-----: |
 | statsd | input | support for https://github.com/etsy/statsd/ protocol | | |
+
+## 0.3 Release
+
+Add OSX Support for various collectors
+
+## 0.4 Release
+
+TBD
