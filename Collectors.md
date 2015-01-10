@@ -1,0 +1,21 @@
+Below is the list of collectors targeted for the 0.1 release.
+
+| Name | Type | Description | Linux | Windows |
+| ---- | ---- | ----------- | :---: | :-----: |
+| cpu | input | percentage of cpu usage by core | X | X |
+| diskspace | input | used, free, and other diskspace values in bytes | X | X |
+| diskusage | input | read/writes per second | X | |
+| load | input | cpu load | | |
+| memory | input | memory stats | X | X |
+| network | input | tx/rx bytes per second | X | |
+| processes | input | process counts by type | | |
+| statsd | input | support for statsd protocol | | |
+| graphite | output | graphite/carbon output plugin | X | X |
+| influxdb | output | http://influxdb.com/ support | | |
+| redis | input | http://redis.io/ stats | | |
+| mysql | input | http://www.mysql.com/ stats | | |
+| elasticsearch | input | http://www.elasticsearch.org/ cluster stats | | |
+| nginx | input | http://nginx.org/ stats | | |
+| unicorn | input | https://github.com/defunkt/unicorn rails stats | | |
+
+
