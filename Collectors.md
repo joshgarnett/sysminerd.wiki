@@ -1,3 +1,5 @@
+## 0.1 Release
+
 Below is the list of collectors targeted for the 0.1 release.
 
 | Name | Type | Description | Linux | Windows |
@@ -17,7 +19,7 @@ Below is the list of collectors targeted for the 0.1 release.
 | nginx | input | http://nginx.org/ stats | | |
 | unicorn | input | https://github.com/defunkt/unicorn rails stats | | |
 
-# 0.2 Release
+## 0.2 Release
 
 | Name | Type | Description | Linux | Windows |
 | ---- | ---- | ----------- | :---: | :-----: |
