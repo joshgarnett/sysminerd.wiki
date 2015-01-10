@@ -7,12 +7,11 @@ Below is the list of collectors targeted for the 0.1 release.
 | cpu | input | percentage of cpu usage by core | X | X |
 | diskspace | input | used, free, and other diskspace values in bytes | X | X |
 | diskusage | input | read/writes per second | X | |
-| load | input | cpu load | | |
+| loadavg | input | cpu load | | |
 | memory | input | memory stats | X | X |
 | network | input | tx/rx bytes per second | X | |
 | processes | input | process counts by type | | |
 | graphite | output | https://github.com/graphite-project/carbon output plugin | X | X |
-| influxdb | output | http://influxdb.com/ support | | |
 | redis | input | http://redis.io/ stats | | |
 | memcached | input | http://memcached.org/ stats | | |
 | mysql | input | http://www.mysql.com/ stats | | |
@@ -25,6 +24,8 @@ Below is the list of collectors targeted for the 0.1 release.
 | Name | Type | Description | Linux | Windows |
 | ---- | ---- | ----------- | :---: | :-----: |
 | statsd | input | support for https://github.com/etsy/statsd/ protocol | | |
+| mongodb | input | support for http://www.mongodb.org/ stats | | |
+| influxdb | output | http://influxdb.com/ support | | |
 
 ## 0.3 Release
 
