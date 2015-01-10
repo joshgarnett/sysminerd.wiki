@@ -9,8 +9,7 @@ Below is the list of collectors targeted for the 0.1 release.
 | memory | input | memory stats | X | X |
 | network | input | tx/rx bytes per second | X | |
 | processes | input | process counts by type | | |
-| statsd | input | support for statsd protocol | | |
-| graphite | output | graphite/carbon output plugin | X | X |
+| graphite | output | https://github.com/graphite-project/carbon output plugin | X | X |
 | influxdb | output | http://influxdb.com/ support | | |
 | redis | input | http://redis.io/ stats | | |
 | mysql | input | http://www.mysql.com/ stats | | |
@@ -18,4 +17,8 @@ Below is the list of collectors targeted for the 0.1 release.
 | nginx | input | http://nginx.org/ stats | | |
 | unicorn | input | https://github.com/defunkt/unicorn rails stats | | |
 
+# 0.2 Release
 
+| Name | Type | Description | Linux | Windows |
+| ---- | ---- | ----------- | :---: | :-----: |
+| statsd | input | support for https://github.com/etsy/statsd/ protocol | | |
