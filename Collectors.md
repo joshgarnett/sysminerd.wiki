@@ -12,6 +12,7 @@ Below is the list of collectors targeted for the 0.1 release.
 | network | input | tx/rx bytes per second | X | |
 | processes | input | process counts by type | | |
 | graphite | output | https://github.com/graphite-project/carbon output plugin | X | X |
+| http_api | output | http endpoint for querying stats on sysminerd and the collectd metrics | | |
 | redis | input | http://redis.io/ stats | | |
 | memcached | input | http://memcached.org/ stats | | |
 | mysql | input | http://www.mysql.com/ stats | | |
