@@ -10,7 +10,7 @@ Below is the list of collectors targeted for the 0.1 release.
 | loadavg | input | cpu load | X | |
 | memory | input | memory stats | X | X |
 | network | input | tx/rx bytes per second | X | |
-| processes | input | process counts by type | | |
+| processes | input | process counts by type | X | |
 | graphite | output | https://github.com/graphite-project/carbon output plugin | X | X |
 | http_api | output | http endpoint for querying stats on sysminerd and the collectd metrics | | |
 | redis | input | http://redis.io/ stats | | |
