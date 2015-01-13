@@ -27,6 +27,8 @@ Below is the list of collectors targeted for the 0.1 release.
 | ---- | ---- | ----------- | :---: | :-----: |
 | statsd | input | support for https://github.com/etsy/statsd/ protocol | | |
 | mongodb | input | support for http://www.mongodb.org/ stats | | |
+| apache | input | support for http://httpd.apache.org/ stats | | |
+| haproxy | input | support for http://www.haproxy.org/ stats | | |
 | influxdb | output | http://influxdb.com/ support | | |
 
 ## 0.3 Release
