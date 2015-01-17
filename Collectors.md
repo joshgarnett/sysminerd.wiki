@@ -14,7 +14,7 @@ Below is the list of collectors targeted for the 0.1 release.
 | internal | input | stats on the sysminerd process itself | X | X |
 | graphite | output | https://github.com/graphite-project/carbon output plugin | X | X |
 | http_api | output | http endpoint for querying stats on sysminerd and the collectd metrics | | |
-| redis | input | http://redis.io/ stats | | |
+| redis | input | http://redis.io/ stats | X | X |
 | memcached | input | http://memcached.org/ stats | | |
 | mysql | input | http://www.mysql.com/ stats | | |
 | elasticsearch | input | http://www.elasticsearch.org/ cluster stats | | |
@@ -27,6 +27,7 @@ Below is the list of collectors targeted for the 0.1 release.
 | ---- | ---- | ----------- | :---: | :-----: |
 | statsd | input | support for https://github.com/etsy/statsd/ protocol | | |
 | mongodb | input | support for http://www.mongodb.org/ stats | | |
+| PostgreSQL | input | support for http://www.postgresql.org/ stats | | |
 | apache | input | support for http://httpd.apache.org/ stats | | |
 | haproxy | input | support for http://www.haproxy.org/ stats | | |
 | influxdb | output | http://influxdb.com/ support | | |
